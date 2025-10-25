@@ -1,0 +1,61 @@
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.log
+
+# Virtual environment folders
+venv/
+env/
+.venv/
+
+# IDE / Editor settings
+.vscode/
+.idea/
+*.swp
+
+# Environment and credentials
+.env
+.env.*
+*.key
+*.pem
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints
+
+# Temporary files
+*.tmp
+*.bak
+*.old
+
+# Local testing files or datasets
+data/
+datasets/
+logs/
+output/
+tmp/
+uploads/
+*.csv
+*.jsonl
+
+# Model checkpoints or weights (if used later)
+*.pt
+*.pth
+*.h5
+*.onnx
+*.joblib
+*.pkl
+
+# Node.js artifacts (if any JS helper scripts exist)
+node_modules/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
